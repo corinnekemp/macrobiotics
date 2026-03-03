@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Macrobiotic Living | 和の暮らし</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Noto+Serif+JP:wght@300;400&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --bg: #11130f;
+    --text: #e8e6df;
+    --accent: #8c9a7a;
+    --section: #181c17;
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Noto Serif JP', serif;
+    line-height: 1.8;
+    overflow-x: hidden;
+}
+
+header {
+    text-align: center;
+    padding: 100px 20px 60px;
+}
+
+header h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 50px;
+    letter-spacing: 4px;
+}
+
+header p {
+    font-size: 14px;
+    letter-spacing: 3px;
+    opacity: 0.7;
+}
+
+button {
+    margin-top: 20px;
+    padding: 8px 18px;
+    border: 1px solid var(--accent);
+    background: transparent;
+    color: var(--accent);
+    cursor: pointer;
+}
+
+button:hover {
+    background: var(--accent);
+    color: black;
+}
+
+section {
+    padding: 80px 15%;
+    background: var(--section);
+    margin: 40px 0;
+}
+
+h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 34px;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+h3 {
+    margin-top: 40px;
+    color: var(--accent);
+}
+
+ul {
+    padding-left: 20px;
+}
+
+.light {
+    --bg: #f4f1ea;
+    --text: #222;
+    --accent: #6b7c59;
+    --section: #ffffff;
+}
+
+/* Sakura animation */
+.sakura {
+    position: fixed;
+    top: -10px;
+    font-size: 18px;
+    animation: fall linear infinite;
+}
+
+@keyframes fall {
+    to { transform: translateY(110vh); }
+}
+
+footer {
+    text-align: center;
+    padding: 40px;
+    opacity: 0.6;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>MACROBIOTIC LIVING</h1>
+<p>和の暮らし • Kyoto Editorial Edition</p>
+<button onclick="toggleMode()">Toggle Night Mode</button>
+</header>
+
+<section>
+<h2>Origins of Macrobiotics</h2>
+<p>
+Macrobiotics originated in Japan and was popularized in the 20th century by 
+George Ohsawa (Nyoichi Sakurazawa). The philosophy is rooted in traditional 
+Japanese dietary practices, Zen Buddhism, and the concept of yin and yang balance.
+</p>
+<p>
+The word “macrobiotic” comes from the Greek words “macro” (large or long) and “bios” (life), meaning “long life.” 
+The lifestyle emphasizes harmony with nature, seasonal eating, and balance between opposing energies.
+</p>
+</section>
+
+<section>
+<h2>Core Macrobiotic Foods & Benefits</h2>
+
+<h3>Brown Rice (玄米)</h3>
+<ul>
+<li>High in fiber for digestive health</li>
+<li>Stabilizes blood sugar levels</li>
+<li>Provides long-lasting natural energy</li>
+</ul>
+
+<h3>Miso Soup (味噌汁)</h3>
+<ul>
+<li>Contains probiotics for gut health</li>
+<li>Supports immune function</li>
+<li>Rich in minerals and enzymes</li>
+</ul>
+
+<h3>Seasonal Vegetables (旬の野菜)</h3>
+<ul>
+<li>High in antioxidants</li>
+<li>Supports detoxification</li>
+<li>Provides essential vitamins and minerals</li>
+</ul>
+
+<h3>Tofu (豆腐)</h3>
+<ul>
+<li>Excellent plant-based protein</li>
+<li>Supports heart health</li>
+<li>Contains calcium and iron</li>
+</ul>
+
+<h3>Sea Vegetables (海藻)</h3>
+<ul>
+<li>Rich in iodine for thyroid function</li>
+<li>High mineral content</li>
+<li>Supports metabolic balance</li>
+</ul>
+
+<h3>Adzuki Beans (小豆)</h3>
+<ul>
+<li>Supports kidney health</li>
+<li>High in iron and fiber</li>
+<li>Promotes stable energy levels</li>
+</ul>
+
+</section>
+
+<section>
+<h2>Physical Benefits of the Macrobiotic Lifestyle</h2>
+<ul>
+<li>Improved digestion through whole foods and fiber</li>
+<li>Steady energy without extreme spikes or crashes</li>
+<li>Reduced intake of processed foods</li>
+<li>Balanced nutrient intake from plant-based sources</li>
+<li>Support for cardiovascular health</li>
+</ul>
+</section>
+
+<section>
+<h2>Mental & Emotional Benefits</h2>
+<ul>
+<li>Encourages mindful eating practices</li>
+<li>Promotes a slower, intentional lifestyle</li>
+<li>Creates routine and structure around meals</li>
+<li>Reduces stress through simplicity</li>
+<li>Strengthens connection to nature and seasons</li>
+</ul>
+</section>
+
+<footer>
+© 2026 • Editorial Macrobiotic Project
+</footer>
+
+<script>
+function toggleMode(){
+document.body.classList.toggle("light");
+}
+
+/* Sakura petals */
+for(let i=0;i<25;i++){
+let sakura=document.createElement("div");
+sakura.className="sakura";
+sakura.innerText="🌸";
+sakura.style.left=Math.random()*100+"vw";
+sakura.style.animationDuration=(6+Math.random()*6)+"s";
+sakura.style.opacity=Math.random();
+document.body.appendChild(sakura);
+}
+</script>
+
+</body>
+</html>
